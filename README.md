@@ -4,7 +4,7 @@
 
 Formado em Engenharia de Software, moro em São Paulo. Comecei a programar porque queria fazer jogos, hoje passo a maior parte do tempo quebrando a cabeça com arquitetura, performance e escalabilidade. As vezes toco no godot e unity nas horas vagas.
 
-No dia a dia, meu stack gira em torno de TypeScript, NestJS, React, MongoDB, Redis e Docker. Ultimamente tenho focado em Python e Machine Learning para dar o próximo passo na carreira e tirar do papel projetos mais robustos.
+No dia a dia, meu stack gira em torno de TypeScript, PHP, NestJS, React, MongoDB, Redis e Docker. Ultimamente tenho focado em Python e Machine Learning para dar o próximo passo na carreira e tirar do papel projetos mais robustos.
 
 📌 **Links importantes**  
 - [LinkedIn](https://www.linkedin.com/in/silva-luc/)  
