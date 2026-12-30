@@ -1,15 +1,10 @@
 <h1 align="center">
-  E ai, tudo certo?
+  Opa, tudo certo?
 </h1>
 
-Sou de São Paulo, tenho 23 anos e sou formado em **Engenharia de Software**.
-Minha principal meta é me tornar um desenvolvedor completo, com domínio tanto no **backend** quanto no **frontend**, e com foco especial em **performance, escalabilidade e boas práticas de engenharia**.
+Formado em Engenharia de Software, moro em São Paulo. Comecei a programar porque queria fazer jogos, hoje passo a maior parte do tempo quebrando a cabeça com arquitetura, performance e escalabilidade. As vezes toco no godot e unity nas horas vagas.
 
-Desde criança, sempre fui fascinado por jogos e sonhava em criar os meus próprios. Em 2017, dei o primeiro passo nessa direção com um curso de desenvolvimento de jogos, que aumentou meu interesse por programação. Entretanto, foi somente ao ingressar na faculdade que comecei a desenvolver aplicações de fato, seguindo a trilha do [The Odin Project](https://www.theodinproject.com/paths/full-stack-javascript) para tentar construir uma base sólida com projetos práticos.
-
-Tenho trabalhado principalmente com **TypeScript**, **Node.js**, **OracleDB** e **React**, mas também exploro outras tecnologias como **Python** e **C#**, com o objetivo de expandir meu conhecimento técnico e fortalecer minha base como desenvolvedor.
-
-Estou sempre tentando adquirir mais conhecimento na área, seja por livros, projetos pessoais (e outras aplicações práticas) ou pesquisa.
+No dia a dia, meu stack gira em torno de TypeScript, NestJS, React, MongoDB, Redis e Docker. Ultimamente tenho focado em Python e Machine Learning para dar o próximo passo na carreira e tirar do papel projetos mais robustos.
 
 📌 **Links importantes**  
 - [LinkedIn](https://www.linkedin.com/in/silva-luc/)  
@@ -18,11 +13,9 @@ Estou sempre tentando adquirir mais conhecimento na área, seja por livros, proj
 [![wakatime](https://wakatime.com/badge/user/c1b7afcb-168f-4074-bcff-1c6756fac9a3.svg)](https://wakatime.com/@c1b7afcb-168f-4074-bcff-1c6756fac9a3)  
 ![](https://komarev.com/ghpvc/?username=luc-silva&color=blue)
 
-> 💡 **Projetos Recentes**
-- [Electroware](https://github.com/luc-silva/electroware) — Marketplace com autenticação
-- [Bookwise](https://github.com/luc-silva/Bookwise) — Gerenciador de livros
-- [Taskbuddy](https://github.com/luc-silva/Taskbuddy) — Organizador de tarefas
-- [Portfolio](https://github.com/luc-silva/portfolio) — Página pessoal
+> 💡 **Projetos Relevantes**
+- [Electroware](https://github.com/luc-silva/electroware) - Marketplace com autenticação
+- [Portfolio](https://github.com/luc-silva/portfolio) - Página pessoal
 
 <!--  
 [![tryhackme]( https://tryhackme-badges.s3.amazonaws.com/luc.silva.png)](https://tryhackme.com/p/luc.silva)
